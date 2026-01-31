@@ -1,0 +1,1 @@
+# ajan.all.pay
